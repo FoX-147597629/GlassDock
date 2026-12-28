@@ -1,11 +1,11 @@
 {
   "version": "0.2.0",
   "notes": "GlassDock 首个安装版（v0.2.0）\n- 设置 → 关于 新增「软件更新」：检查更新后自动下载、覆盖安装并重启\n- 启动后后台静默检查（8 秒后首次、之后每 6 小时），发现新版本在「关于」上亮红点提示\n- 更新保留全部 Dock 设置、程序列表与图标缓存",
-  "pub_date": "2026-12-28T09:25:00Z",
+  "pub_date": "2026-12-28T09:35:00Z",
   "platforms": {
     "windows-x86_64": {
       "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.2.0/GlassDock_0.2.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ2JuRXRnd0ZXWjhpdGpKeksrcHF2cEV2QmdlVGwxcUh0N0hoZU5iMXM3RVRUS2hsaFA0VmJRUFNuTnhYbDNua25kZitQVE9CdXQyakpObkNMZVRQU1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3NjE2CWZpbGU6R2xhc3NEb2NrXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMAo1NVkrczVucHNMNGFnU0xvbktBV3ppZStFNDRjNnlFS0I0ZHB0ZzFjcDUxa0hIbFVqOXNUMkEyYUNmaU1qMkpLYlYzLzRXS2UxOVBXay91eW91NkFDUT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ2IzaXJEOHN4d2s1djdrNUxSSGJFbW04WEMvMzVXMnd4UmJNeUJJUVNKUGNwdVJreVFWUHoyTXhGL0w2ZzhlcGllV2JaVVlDc09HRUI2MUZjYVd6SUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3ODQ3CWZpbGU6R2xhc3NEb2NrXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApTeE12NnlmUitPeXQwNENHZXRuQjNxeHIzNjdBTnE4YXFIdCtjbWZGeDcySUdWVWFXVVM0OVBRa2g3amRCT09qS3ZyaCtjbTQxVU1URHQwWmxoTUxDdz09Cg=="
     }
   }
 }
