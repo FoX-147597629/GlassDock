@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
-  "notes": "GlassDock v0.2.4（更新连接稳定性验证版）\n- 功能与 v0.2.3 相同，用于验证 国内网络下更新清单/安装包自动回退 gh-proxy 镜像 的完整更新链路",
-  "pub_date": "2026-12-28T09:26:53Z",
+  "version": "0.2.5",
+  "notes": "GlassDock v0.2.5\n- 更新清单请求增加版本号缓存参数，避免镜像缓存到旧清单\n- 国内网络下自动走 gh-proxy 镜像获取更新清单与安装包（仍强制 minisign 验签）\n- 包含 v0.2.2 的改动：修复 Dock 底边透明切边、去掉缩略图预览卡片「点击缩略图切换」提示文字",
+  "pub_date": "2026-12-28T09:28:28Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.2.4/GlassDock_0.2.4_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ1JDZENZNkJGVnNONWh1QTFjeDdoOUpKZ05JelRsVE9VdGIyZ2lTUmpDdCt4YTVkaUNkTGNLN25TeTE2QkRvNnRMNjRYUE8zMlRiOFBTWXJ2bEd6MndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUwMDEzCWZpbGU6R2xhc3NEb2NrXzAuMi40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNApQMFYwakJsYVVGR2t6U0o5QnBqN2F4em04VWsyaHd2cEl4WkFSOWYzQVR0TW9mU053TitmNzhqd2Y4Zkc3MjBpcnkzeDJTYkJjMm1XcVAwTFBpRTNBdz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ1JwdWdxc1BhRWtMbUtNNExzNjZnK3Zha3J3dGU5bkFOdmZmNHBUNjBENFNhaTFjSGw4a0hYSGpxMThCNmtaMkhrb2ZwUEsySTFmVmhoZ1Bzc1BRd1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUwMTA4CWZpbGU6R2xhc3NEb2NrXzAuMi41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNQozcWJGSmhrSHJ6N0J2STNCcHlFZE1MVkpTTWVXUXNKY0VyNUpCcDJkV05hRUFtY0I4K2FVQUxmbHZVajhpVnNDQlFMNFd1OWUyY1Z3WU1uWHJOeDdBdz09Cg==",
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.2.5/GlassDock_0.2.5_x64-setup.exe"
     }
   }
 }
