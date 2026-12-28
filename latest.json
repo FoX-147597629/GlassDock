@@ -1,11 +1,11 @@
 {
-  "version": "0.2.7",
-  "notes": "1. 最小化窗口悬停也能显示实时缩略图 2. 截图/录屏可以拍到 Dock 栏 3. 修复图标名称气泡周围投影切边 4. 移除拖拽 Dock 栏时的提示方块 5. 优化内存占用：合并渲染进程、限制 V8 堆、玻璃帧复用缓冲，内存明显下降",
-  "pub_date": "2026-12-28T11:03:14Z",
+  "version": "0.2.8",
+  "notes": "1. 修复 DOCK 栏在截屏/录屏/远程画面中不显示的问题，Dock 始终可见 2. 背景模糊改为静态取色（启动、拖动结束、布局变化时抓取 Dock 正后方真实背景并保存静态模糊底图），不实时抓屏，位置不再错位 3. 修复点击图标时窗口上方出现原生标题条方块 4. 点击图标动效改为弹性上下回弹，不再放大",
+  "pub_date": "2026-12-28T14:49:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ2JrNy9lbWZmNG1ySjVFdEpjT2kwcXRxcVJWclR5dEVWOGVEVDlKZlN1Z2RrWWJOTytCK0lSZUtqYTk0cVJhYVA0OFZ3clVTZDlkK2VRV2VlcFR1Q1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDU1Nzk0CWZpbGU6R2xhc3NEb2NrXzAuMi43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNwpNMEpsWmtkZHdhU0xmZEx2OXBVMEJmbWVJZFNwUTNockVQemhXd3RDUWJjRDgrcnlnb1BQUGM5QU11eUs1b3JJMTZOWWh1TDZNR0x5cmlXR2twSVVBQT09Cg==",
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.2.7/GlassDock_0.2.7_x64-setup.exe"
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.2.8/GlassDock_0.2.8_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ1dvSGdsa1BHeCtaSlNCY0RxejVyZHF1enVaKzVhODdmOENHMERsMW5HVUVONkNwSmxRZnNHQjZNRy9rNEFLVWRGTkJaN0x1ZHk5RXQ1UkErdjJPRHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY5Mzk0CWZpbGU6R2xhc3NEb2NrXzAuMi44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuOAo0dndWZms4cW9RdFBOWkNmdktlSms3VUM0Mk9obVJSZXJobEszTG0vckcvU0licW5BelRIVTBzMEJkaTZtVnBubXYwUmRESFZkMklOam9rc3oyTHVEUT09Cg=="
     }
   }
 }
