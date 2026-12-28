@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "GlassDock 首个安装版（v0.2.0）\n- 设置 → 关于 新增「软件更新」：检查更新后自动下载、覆盖安装并重启\n- 启动后后台静默检查（8 秒后首次、之后每 6 小时），发现新版本在「关于」上亮红点提示\n- 更新保留全部 Dock 设置、程序列表与图标缓存",
+  "pub_date": "2026-12-28T09:05:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.2.0/GlassDock_0.2.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ1ZGVmdrMTVXTkFHaEwzYUtvRkRDWVQrcUd5S29WZWtaT3N1cTRuSmp4Ujl4TXRYNThBU21TOHR6MThxdVhCNEpDampyeDlGU2kxMGFvVXRNZXNBUGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ3MjI5CWZpbGU6R2xhc3NEb2NrXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApxV2w5RlZNeXFuREwvU09oUUJsYURxS1FmRUwvZkZmV2wwUEY5ZGxIb2dCaE1XMWFxMS85Zk91SFIwK0ZaNDVVMStMTkkwRkpjbE5salJOU2RKTEZCdz09Cg=="
+    }
+  }
+}
