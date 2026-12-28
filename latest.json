@@ -1,11 +1,11 @@
 {
-  "version": "0.2.5",
-  "notes": "GlassDock v0.2.5\n- 更新清单请求增加版本号缓存参数，避免镜像缓存到旧清单\n- 国内网络下自动走 gh-proxy 镜像获取更新清单与安装包（仍强制 minisign 验签）\n- 包含 v0.2.2 的改动：修复 Dock 底边透明切边、去掉缩略图预览卡片「点击缩略图切换」提示文字",
-  "pub_date": "2026-12-28T09:28:28Z",
+  "version": "0.2.6",
+  "notes": "修复 Dock 胶囊左下/右下角投影切边：移除底部 clip-path 裁剪与图标倒影溢出，窗口底部增加投影留白、命中区与阴影同步收紧",
+  "pub_date": "2026-12-28T09:53:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ1JwdWdxc1BhRWtMbUtNNExzNjZnK3Zha3J3dGU5bkFOdmZmNHBUNjBENFNhaTFjSGw4a0hYSGpxMThCNmtaMkhrb2ZwUEsySTFmVmhoZ1Bzc1BRd1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUwMTA4CWZpbGU6R2xhc3NEb2NrXzAuMi41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNQozcWJGSmhrSHJ6N0J2STNCcHlFZE1MVkpTTWVXUXNKY0VyNUpCcDJkV05hRUFtY0I4K2FVQUxmbHZVajhpVnNDQlFMNFd1OWUyY1Z3WU1uWHJOeDdBdz09Cg==",
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.2.5/GlassDock_0.2.5_x64-setup.exe"
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.2.6/GlassDock_0.2.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNFpKT1g4b3pNZ2NjSHZWT3hncEdEdzZRQkdKYy9HTVJ4blkzaXlCYTY4WmlDNGxrcGEwUmU3TStJRHluTkVnMmQrVFNPZEpDSWFRNUFjamhDSnIwUHZSMG9pLzZmdWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxNTk5CWZpbGU6R2xhc3NEb2NrXzAuMi42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNgp3Z0NnZXpYRVBleFpvNXJvTS9UTmNJVVV5dThuTHY4RW1QVHVhUERYb3FwQzAveTBnY1h0MWdxZEtTaWFpcGxmTmhoV0FqNmpNSnN1SnRhY2NoaGRCQT09Cg=="
     }
   }
 }
