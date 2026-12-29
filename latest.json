@@ -1,10 +1,10 @@
 {
-  "version": "0.3.5",
-  "notes": "修复上一版绘制参数调整可能造成的悬停与交互动画不更新问题，恢复完整的逐帧绘制参数。",
-  "pub_date": "2026-12-29T11:01:46Z",
+  "version": "0.3.6",
+  "notes": "针对 Win10 最大化和最小化时的轻微闪烁，延迟确认自动隐藏状态，减少窗口层级切换。",
+  "pub_date": "2026-12-29T11:10:16Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.5/GlassDock_0.3.5_x64-setup.exe"
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.6/GlassDock_0.3.6_x64-setup.exe"
     }
   }
 }
