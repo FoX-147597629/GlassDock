@@ -1,10 +1,10 @@
 {
-  "version": "0.3.2",
-  "notes": "1. 修复回到桌面时 Dock 被误隐藏的问题 2. 图标按实际绘制尺寸选档提取，缩小绘制改为面积平均采样，减少图标锯齿",
-  "pub_date": "2026-12-29T06:28:13Z",
+  "version": "0.3.3",
+  "notes": "修复 Win+D 显示桌面后 Dock 消失的问题，切回程序时恢复窗口层级。",
+  "pub_date": "2026-12-29T07:39:27Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.2/GlassDock_0.3.2_x64-setup.exe"
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.3/GlassDock_0.3.3_x64-setup.exe"
     }
   }
 }
