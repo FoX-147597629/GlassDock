@@ -1,10 +1,10 @@
 {
-  "version": "0.3.4",
-  "notes": "针对 Windows 10 Dock 闪烁进行优化，减少重复调整窗口层级和绘制时的窗口几何更新。请在 Windows 10 上测试。",
-  "pub_date": "2026-12-29T10:56:38Z",
+  "version": "0.3.5",
+  "notes": "修复上一版绘制参数调整可能造成的悬停与交互动画不更新问题，恢复完整的逐帧绘制参数。",
+  "pub_date": "2026-12-29T11:01:46Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.4/GlassDock_0.3.4_x64-setup.exe"
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.5/GlassDock_0.3.5_x64-setup.exe"
     }
   }
 }
