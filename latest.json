@@ -1,10 +1,10 @@
 {
-  "version": "0.3.3",
-  "notes": "修复 Win+D 显示桌面后 Dock 消失的问题，切回程序时恢复窗口层级。",
-  "pub_date": "2026-12-29T07:39:27Z",
+  "version": "0.3.4",
+  "notes": "针对 Windows 10 Dock 闪烁进行优化，减少重复调整窗口层级和绘制时的窗口几何更新。请在 Windows 10 上测试。",
+  "pub_date": "2026-12-29T10:56:38Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.3/GlassDock_0.3.3_x64-setup.exe"
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.4/GlassDock_0.3.4_x64-setup.exe"
     }
   }
 }
