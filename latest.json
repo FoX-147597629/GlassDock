@@ -1,10 +1,10 @@
 {
-  "version": "0.3.1",
-  "notes": "拖拽图标、外部拖入与分隔符拖动改为实时丝滑让位重排，去掉插入线",
-  "pub_date": "2026-12-28T18:26:54Z",
+  "version": "0.3.2",
+  "notes": "1. 修复回到桌面时 Dock 被误隐藏的问题 2. 图标按实际绘制尺寸选档提取，缩小绘制改为面积平均采样，减少图标锯齿",
+  "pub_date": "2026-12-29T06:28:13Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.1/GlassDock_0.3.1_x64-setup.exe"
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.2/GlassDock_0.3.2_x64-setup.exe"
     }
   }
 }
