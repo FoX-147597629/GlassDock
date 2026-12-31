@@ -1,10 +1,10 @@
 {
-  "version": "0.3.6",
-  "notes": "针对 Win10 最大化和最小化时的轻微闪烁，延迟确认自动隐藏状态，减少窗口层级切换。",
-  "pub_date": "2026-12-29T11:10:16Z",
+  "version": "0.3.7",
+  "notes": "修复首次点击图标时弹跳动画偶尔消失的问题。松开鼠标后先绘制上弹，再在后台启动程序或切换窗口。统一点击和拖拽的判定，避免轻微移动鼠标时漏掉点击。",
+  "pub_date": "2026-12-31T03:36:54Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.6/GlassDock_0.3.6_x64-setup.exe"
+      "url": "https://github.com/FoX-147597629/GlassDock/releases/download/v0.3.7/GlassDock_0.3.7_x64-setup.exe"
     }
   }
 }
